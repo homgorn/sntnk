@@ -1,6 +1,6 @@
 # Как снизить расход топлива: 7 рабочих способов без ремонта
 
-> Источник: https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/
+> Источник: https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/
 > Как снизить расход топлива: 7 способов — чистая топливная система, стиль езды, давление в шинах, своевременное ТО, зимние режимы. С каким эффектом считать.
 
 
@@ -125,38 +125,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Сколько стоит обработка бака Syntonik](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/)
+          [![Сколько стоит обработка бака Syntonik](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/)
 
 Экономия
 ### Сколько стоит обработка бака Syntonik
 
 Сколько стоит обработать бак Syntonik: 2,2 ₽ на литр топлива, 88 ₽ на 40-литровый бак, 220 ₽ на 100 литров. Полный расчёт окупаемости.
 
-[Читать статью →](https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/)
+[Читать статью →](https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/)
 
-          [![Экономия на 100 литрах топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+          [![Экономия на 100 литрах топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
 Экономия
 ### Экономия на 100 литрах топлива
 
 Сколько экономит Syntonik на 100 литрах: обработка 220 ₽, пример расчёта при 10% и 25% снижения расхода, чистая выгода в рублях за бак и за
 
-[Читать статью →](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
-          [![Бортовой компьютер: как правильно считать расход](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/bortovoy-kompyuter-kak-schitat-rashod/)
+          [![Бортовой компьютер: как правильно считать расход](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/bortovoy-kompyuter-kak-schitat-rashod/)
 
 Инструкции
 ### Бортовой компьютер: как правильно считать расход
 
 Как правильно считать расход по бортовому компьютеру: средний расход, сброс trip, мгновенный расход. Почему показания БК врут и как их сравн
 
-[Читать статью →](https://syntonik.pages.dev/blog/bortovoy-kompyuter-kak-schitat-rashod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/bortovoy-kompyuter-kak-schitat-rashod/)
 
 Готовы проверить результат?
 
@@ -164,8 +164,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/ · Syntonik · контакты: https://t.me/ecosyntonik

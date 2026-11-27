@@ -1,6 +1,6 @@
 # Как Syntonik снижает расход топлива: механизм действия до 35%
 
-> Источник: https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/
+> Источник: https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/
 > Как Syntonik снижает расход топлива: очистка отложений, полнота сгорания, дожиг. Механизм действия добавки и что говорят замеры водителей — до 35% экономии.
 
 
@@ -51,7 +51,7 @@ Syntonik работает с каждым из этих пунктов посл�
 
 1. Один и тот же маршрут. Рабочая поездка по городу лучше всего: 10–15 км, пробки, светофоры — максимальная нагрузка на топливную систему.
 2. Одинаковый сезон. Зимний расход выше на 10–15% из-за прогревов и плотной смеси; сравнивать январь с июлем нельзя.
-3. Расчёт по одометру и литрам с АЗС, а не по бортовику. Методику разобрали в статье [как проверять расход](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/).
+3. Расчёт по одометру и литрам с АЗС, а не по бортовику. Методику разобрали в статье [как проверять расход](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/).
 
 | Показатель | До применения | После 5 баков | Комментарий |
 |---|---|---|---|
@@ -107,38 +107,38 @@ Syntonik работает с каждым из этих пунктов посл�
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Что такое Syntonik: состав, принцип работы и виды](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/chto-tako-syntonik/)
+          [![Что такое Syntonik: состав, принцип работы и виды](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/chto-tako-syntonik/)
 
 Основы
 ### Что такое Syntonik: состав, принцип работы и виды
 
 Syntonik — концентрированная добавка-модификатор топлива для бензина, дизеля, мазута и ГБО. Как работает состав, что входит в линейку и чем
 
-[Читать статью →](https://syntonik.pages.dev/blog/chto-tako-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/chto-tako-syntonik/)
 
-          [![Состав Syntonik и технология добавки](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/sostav-syntonik/)
+          [![Состав Syntonik и технология добавки](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/sostav-syntonik/)
 
 Основы
 ### Состав Syntonik и технология добавки
 
 Состав Syntonik и принцип работы: активные компоненты модификатора, распыление через форсунки, дожиг топлива. Что известно о технологии прод
 
-[Читать статью →](https://syntonik.pages.dev/blog/sostav-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/sostav-syntonik/)
 
-          [![Syntonik для такси и каршеринга](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/syntonik-dlya-taksi/)
+          [![Syntonik для такси и каршеринга](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/)
 
 Сегменты
 ### Syntonik для такси и каршеринга
 
 Syntonik для такси и каршеринга: дозировка, методика замеров при интенсивной эксплуатации, расчёт окупаемости при пробеге 3000+ км в месяц.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-taksi/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/)
 
 Готовы проверить результат?
 
@@ -146,8 +146,8 @@ Syntonik для такси и каршеринга: дозировка, мето
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/ · Syntonik · контакты: https://t.me/ecosyntonik

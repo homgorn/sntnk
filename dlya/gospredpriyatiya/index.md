@@ -1,6 +1,6 @@
 # Syntonik для государственных и муниципальных учреждений
 
-> Источник: https://syntonik.pages.dev/dlya/gospredpriyatiya/
+> Источник: https://syntonik.r00m.ru/dlya/gospredpriyatiya/
 > Поставка Syntonik для бюджетных организаций: документы, чеки, дозировка для служебного транспорта и коммунальной техники.
 
 
@@ -26,43 +26,43 @@
 
 Паспорт безопасности и инструкция предоставляются по запросу вместе с поставкой.
 
-> Подбор объёма и консультация — в [контактах](https://syntonik.pages.dev/kontakty/) или в [Telegram-канале](https://t.me/ecosyntonik). Дозировка для всей линейки едина: 1 мл на 10 литров топлива.
+> Подбор объёма и консультация — в [контактах](https://syntonik.r00m.ru/kontakty/) или в [Telegram-канале](https://t.me/ecosyntonik). Дозировка для всей линейки едина: 1 мл на 10 литров топлива.
 
 ## Материалы по теме
 
-- [Контакты и реквизиты](https://syntonik.pages.dev/kontakty/)
-- [Где купить](https://syntonik.pages.dev/blog/gde-kupit-syntonik/)
+- [Контакты и реквизиты](https://syntonik.r00m.ru/kontakty/)
+- [Где купить](https://syntonik.r00m.ru/blog/gde-kupit-syntonik/)
 
 Читайте также
 
 ## Статьи блога
 
-[![Дозировка Syntonik: мерный шприц и бак автомобиля](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[![Дозировка Syntonik: мерный шприц и бак автомобиля](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка Syntonik: сколько лить
 
 Таблица дозировок на бак любого объёма и расчёт упаковки.
 
-[Читать →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
-[![Замер расхода топлива: одометр и чек с АЗС](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[![Замер расхода топлива: одометр и чек с АЗС](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Инструкции
 ### Как проверять расход честно
 
 Методика замера по одометру и ошибки бортового компьютера.
 
-[Читать →](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[Читать →](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
-[![Цены на Syntonik 2026: упаковки и прайс](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[![Цены на Syntonik 2026: упаковки и прайс](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Цены
 ### Цены 2026: прайс по фасовкам
 
 Сколько стоит обработка бака и что дешевле — 100 мл или литр.
 
-[Читать →](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[Читать →](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Готовы проверить результат?
 
@@ -70,8 +70,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/dlya/gospredpriyatiya/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/dlya/gospredpriyatiya/ · Syntonik · контакты: https://t.me/ecosyntonik

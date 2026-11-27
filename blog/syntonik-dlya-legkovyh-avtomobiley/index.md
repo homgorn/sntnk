@@ -1,6 +1,6 @@
 # Syntonik для легковых автомобилей: город, трасса, смешанный цикл
 
-> Источник: https://syntonik.pages.dev/blog/syntonik-dlya-legkovyh-avtomobiley/
+> Источник: https://syntonik.r00m.ru/blog/syntonik-dlya-legkovyh-avtomobiley/
 > Syntonik для легковых авто: как работает в городе и на трассе, какие результаты даёт в смешанном цикле, замеры на популярных моделях и советы по применению.
 
 
@@ -65,7 +65,7 @@
 
 ## Реалистичные ожидания по сегментам
 
-Кроссоверы и внедорожники (RAV4, Tiguan, CR-V) в городе показывают 10–14 л/100 км, и после курса обычно опускаются на 1–2 литра. Седаны (Camry, Accord, Optima) выигрывают чуть меньше в абсолютных литрах, но больше в процентах. Малолитражки (Solaro, Polo, Granta) экономят 0,5–1 л — в процентах это те же 10–15%. Точные цифры смотрите в разделе [отзывы](https://syntonik.pages.dev/otzyvy/).
+Кроссоверы и внедорожники (RAV4, Tiguan, CR-V) в городе показывают 10–14 л/100 км, и после курса обычно опускаются на 1–2 литра. Седаны (Camry, Accord, Optima) выигрывают чуть меньше в абсолютных литрах, но больше в процентах. Малолитражки (Solaro, Polo, Granta) экономят 0,5–1 л — в процентах это те же 10–15%. Точные цифры смотрите в разделе [отзывы](https://syntonik.r00m.ru/otzyvy/).
 
 ## Что выбрать: промывку или постоянную дозу
 
@@ -120,38 +120,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Syntonik для такси и каршеринга](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/syntonik-dlya-taksi/)
+          [![Syntonik для такси и каршеринга](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/)
 
 Сегменты
 ### Syntonik для такси и каршеринга
 
 Syntonik для такси и каршеринга: дозировка, методика замеров при интенсивной эксплуатации, расчёт окупаемости при пробеге 3000+ км в месяц.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-taksi/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/)
 
-          [![Syntonik для грузовиков и автопарков](https://syntonik.pages.dev/assets/img/hero/gazelle.png)](https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/)
+          [![Syntonik для грузовиков и автопарков](https://syntonik.r00m.ru/assets/img/hero/gazelle.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/)
 
 Сегменты
 ### Syntonik для грузовиков и автопарков
 
 Syntonik для грузового транспорта и автопарков: дозировка по объёму, экономика на КАМАЗах и тягачах, методика контрольных замеров для юрлиц.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/)
 
-          [![Syntonik для бензиновых двигателей](https://syntonik.pages.dev/assets/img/hero/fuel-products.png)](https://syntonik.pages.dev/blog/syntonik-dlya-benzina/)
+          [![Syntonik для бензиновых двигателей](https://syntonik.r00m.ru/assets/img/hero/fuel-products.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-benzina/)
 
 Типы топлива
 ### Syntonik для бензиновых двигателей
 
 Syntonik для бензиновых двигателей: работа с инжектором, GDI и TSI, дозировка 1 мл на 10 л, эффект по отзывам владельцев и сроки проявления.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-benzina/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-benzina/)
 
 Готовы проверить результат?
 
@@ -159,8 +159,8 @@ Syntonik для бензиновых двигателей: работа с ин�
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/syntonik-dlya-legkovyh-avtomobiley/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/syntonik-dlya-legkovyh-avtomobiley/ · Syntonik · контакты: https://t.me/ecosyntonik

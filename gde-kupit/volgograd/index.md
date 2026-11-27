@@ -1,6 +1,6 @@
 # Syntonik в Волгограде: пункт выдачи СДЭК, адрес и доставка
 
-> Источник: https://syntonik.pages.dev/gde-kupit/volgograd/
+> Источник: https://syntonik.r00m.ru/gde-kupit/volgograd/
 > Купить Syntonik в Волгограде: пункт выдачи СДЭК, Рабоче-Крестьянская улица, 11А. Доставка ТК по ЮФО 1–3 дня. Телефон +7 919 715-79-79, почта x.element@bk.ru.
 
 
@@ -67,11 +67,11 @@
 
 ## Материалы перед покупкой
 
-- [Цены 2026: прайс по фасовкам](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
-- [Как выбрать объём упаковки](https://syntonik.pages.dev/blog/kak-vybrat-obem-syntonik/)
-- [Дозировка и таблица на бак](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
-- [Как проверять расход топлива](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
-- [Отзывы и замеры расхода](https://syntonik.pages.dev/otzyvy/)
+- [Цены 2026: прайс по фасовкам](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
+- [Как выбрать объём упаковки](https://syntonik.r00m.ru/blog/kak-vybrat-obem-syntonik/)
+- [Дозировка и таблица на бак](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
+- [Как проверять расход топлива](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
+- [Отзывы и замеры расхода](https://syntonik.r00m.ru/otzyvy/)
 
 Готовы проверить результат?
 
@@ -79,8 +79,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/gde-kupit/volgograd/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/gde-kupit/volgograd/ · Syntonik · контакты: https://t.me/ecosyntonik

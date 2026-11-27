@@ -1,6 +1,6 @@
 # Syntonik в Самаре: пункт выдачи СДЭК, адрес и доставка
 
-> Источник: https://syntonik.pages.dev/gde-kupit/samara/
+> Источник: https://syntonik.r00m.ru/gde-kupit/samara/
 > Купить Syntonik в Самаре: пункт выдачи СДЭК, Молодогвардейская улица, 180. Доставка родной город продавца: доставка по Самаре 1–2 дня, самовывоз по договорённости. Телефон +7 
 
 
@@ -67,11 +67,11 @@
 
 ## Материалы перед покупкой
 
-- [Цены 2026: прайс по фасовкам](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
-- [Как выбрать объём упаковки](https://syntonik.pages.dev/blog/kak-vybrat-obem-syntonik/)
-- [Дозировка и таблица на бак](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
-- [Как проверять расход топлива](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
-- [Отзывы и замеры расхода](https://syntonik.pages.dev/otzyvy/)
+- [Цены 2026: прайс по фасовкам](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
+- [Как выбрать объём упаковки](https://syntonik.r00m.ru/blog/kak-vybrat-obem-syntonik/)
+- [Дозировка и таблица на бак](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
+- [Как проверять расход топлива](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
+- [Отзывы и замеры расхода](https://syntonik.r00m.ru/otzyvy/)
 
 Готовы проверить результат?
 
@@ -79,8 +79,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/gde-kupit/samara/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/gde-kupit/samara/ · Syntonik · контакты: https://t.me/ecosyntonik

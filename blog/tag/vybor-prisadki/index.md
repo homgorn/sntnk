@@ -1,6 +1,6 @@
 # выбор присадки — статьи и материалы | Syntonik
 
-> Источник: https://syntonik.pages.dev/blog/tag/vybor-prisadki/
+> Источник: https://syntonik.r00m.ru/blog/tag/vybor-prisadki/
 > Статьи с тегом «выбор присадки»: практические материалы о добавке к топливу Syntonik — применение, замеры, экономия. 1 публикаций.
 
 
@@ -8,18 +8,18 @@
 
 Статьи с тегом «выбор присадки»: практические материалы о добавке к топливу Syntonik — применение, замеры, экономия. 1 публикаций.
 
-1 материалов в подборке · [Все статьи блога](https://syntonik.pages.dev/blog/)
+1 материалов в подборке · [Все статьи блога](https://syntonik.r00m.ru/blog/)
 
-          [![Как выбирать присадку для топлива](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/)
+          [![Как выбирать присадку для топлива](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/)
 
 Выбор
 ### Как выбирать присадку для топлива
 
 Как выбрать присадку в топливо: 5 критериев — документы, дозировка, методика замеров, прозрачность состава и отзывы с цифрами. На что смотре
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/)
 
-[100 литров](https://syntonik.pages.dev/blog/tag/100-litrov/)[92-й бензин](https://syntonik.pages.dev/blog/tag/92-j-benzin/)[Common Rail](https://syntonik.pages.dev/blog/tag/common-rail/)[Euro](https://syntonik.pages.dev/blog/tag/euro/)[GDI](https://syntonik.pages.dev/blog/tag/gdi/)[TSI](https://syntonik.pages.dev/blog/tag/tsi/)[автопарк](https://syntonik.pages.dev/blog/tag/avtopark/)[акции](https://syntonik.pages.dev/blog/tag/akcii/)[антигел](https://syntonik.pages.dev/blog/tag/antigel/)[арифметика](https://syntonik.pages.dev/blog/tag/arifmetika/)[бак 50 литров](https://syntonik.pages.dev/blog/tag/bak-50-litrov/)[безопасность](https://syntonik.pages.dev/blog/tag/bezopasnost/)[бензин](https://syntonik.pages.dev/blog/tag/benzin/)[бортовой компьютер](https://syntonik.pages.dev/blog/tag/bortovoj-kompyuter/)
+[100 литров](https://syntonik.r00m.ru/blog/tag/100-litrov/)[92-й бензин](https://syntonik.r00m.ru/blog/tag/92-j-benzin/)[Common Rail](https://syntonik.r00m.ru/blog/tag/common-rail/)[Euro](https://syntonik.r00m.ru/blog/tag/euro/)[GDI](https://syntonik.r00m.ru/blog/tag/gdi/)[TSI](https://syntonik.r00m.ru/blog/tag/tsi/)[автопарк](https://syntonik.r00m.ru/blog/tag/avtopark/)[акции](https://syntonik.r00m.ru/blog/tag/akcii/)[антигел](https://syntonik.r00m.ru/blog/tag/antigel/)[арифметика](https://syntonik.r00m.ru/blog/tag/arifmetika/)[бак 50 литров](https://syntonik.r00m.ru/blog/tag/bak-50-litrov/)[безопасность](https://syntonik.r00m.ru/blog/tag/bezopasnost/)[бензин](https://syntonik.r00m.ru/blog/tag/benzin/)[бортовой компьютер](https://syntonik.r00m.ru/blog/tag/bortovoj-kompyuter/)
 
 Готовы проверить результат?
 
@@ -27,8 +27,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/tag/vybor-prisadki/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/tag/vybor-prisadki/ · Syntonik · контакты: https://t.me/ecosyntonik

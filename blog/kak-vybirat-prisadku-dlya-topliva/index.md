@@ -1,6 +1,6 @@
 # Как выбирать присадку для топлива: 5 критериев честного выбора
 
-> Источник: https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/
+> Источник: https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/
 > Как выбрать присадку в топливо: 5 критериев — документы, дозировка, методика замеров, прозрачность состава и отзывы с цифрами. На что смотреть при выборе.
 
 
@@ -70,7 +70,7 @@
 
 ## Можно ли совмещать несколько присадок
 
-Технически — можно, но интерпретировать результат станет невозможно. Если вы одновременно льёте октан-корректор, антигел и модификатор, экономию даст комбинация, а выяснить вклад каждой части не выйдет. Разумная схема: одна задача — одна присадка, и переход на новую только после того, как старая отработала бак. Разбор конкретных классов — в статье [как выбрать присадку](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/) и в разделе [типы топлива](https://syntonik.pages.dev/blog/category/tipy-topliva/).
+Технически — можно, но интерпретировать результат станет невозможно. Если вы одновременно льёте октан-корректор, антигел и модификатор, экономию даст комбинация, а выяснить вклад каждой части не выйдет. Разумная схема: одна задача — одна присадка, и переход на новую только после того, как старая отработала бак. Разбор конкретных классов — в статье [как выбрать присадку](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/) и в разделе [типы топлива](https://syntonik.r00m.ru/blog/category/tipy-topliva/).
 
 ## Тест «продавец-на-вопрос»
 
@@ -121,38 +121,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Как выбрать объём Syntonik](https://syntonik.pages.dev/assets/img/hero/catalog-lab.jpg)](https://syntonik.pages.dev/blog/kak-vybrat-obem-syntonik/)
+          [![Как выбрать объём Syntonik](https://syntonik.r00m.ru/assets/img/hero/catalog-lab.jpg)](https://syntonik.r00m.ru/blog/kak-vybrat-obem-syntonik/)
 
 Выбор
 ### Как выбрать объём Syntonik
 
 Как выбрать объём Syntonik под свой пробег: расчёт фасовки от 250 мл до 10 л, сколько заправок хватает, что выгоднее для водителя и для авто
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-vybrat-obem-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-vybrat-obem-syntonik/)
 
-          [![Где купить Syntonik и как не купить подделку](https://syntonik.pages.dev/assets/img/hero/catalog-lab.jpg)](https://syntonik.pages.dev/blog/gde-kupit-syntonik/)
+          [![Где купить Syntonik и как не купить подделку](https://syntonik.r00m.ru/assets/img/hero/catalog-lab.jpg)](https://syntonik.r00m.ru/blog/gde-kupit-syntonik/)
 
 Выбор
 ### Где купить Syntonik и как не купить подделку
 
 Где купить Syntonik: официальный сайт, Telegram-канал, телефон и почта. Признаки настоящего продукта, документы, проверка продавца и порядок
 
-[Читать статью →](https://syntonik.pages.dev/blog/gde-kupit-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/gde-kupit-syntonik/)
 
-          [![Как снизить расход топлива: 7 рабочих способов](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/)
+          [![Как снизить расход топлива: 7 рабочих способов](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/)
 
 Экономия
 ### Как снизить расход топлива: 7 рабочих способов
 
 Как снизить расход топлива: 7 способов — чистая топливная система, стиль езды, давление в шинах, своевременное ТО, зимние режимы. С каким эф
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/)
 
 Готовы проверить результат?
 
@@ -160,8 +160,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/ · Syntonik · контакты: https://t.me/ecosyntonik

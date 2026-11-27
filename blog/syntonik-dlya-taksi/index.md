@@ -1,6 +1,6 @@
 # Syntonik для такси и каршеринга: экономия на большом пробеге
 
-> Источник: https://syntonik.pages.dev/blog/syntonik-dlya-taksi/
+> Источник: https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/
 > Syntonik для такси и каршеринга: дозировка, методика замеров при интенсивной эксплуатации, расчёт окупаемости при пробеге 3000+ км в месяц.
 
 
@@ -131,38 +131,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Syntonik для легковых автомобилей](https://syntonik.pages.dev/assets/img/hero/camry.png)](https://syntonik.pages.dev/blog/syntonik-dlya-legkovyh-avtomobiley/)
+          [![Syntonik для легковых автомобилей](https://syntonik.r00m.ru/assets/img/hero/camry.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-legkovyh-avtomobiley/)
 
 Сегменты
 ### Syntonik для легковых автомобилей
 
 Syntonik для легковых авто: как работает в городе и на трассе, какие результаты даёт в смешанном цикле, замеры на популярных моделях и совет
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-legkovyh-avtomobiley/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-legkovyh-avtomobiley/)
 
-          [![Syntonik для грузовиков и автопарков](https://syntonik.pages.dev/assets/img/hero/gazelle.png)](https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/)
+          [![Syntonik для грузовиков и автопарков](https://syntonik.r00m.ru/assets/img/hero/gazelle.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/)
 
 Сегменты
 ### Syntonik для грузовиков и автопарков
 
 Syntonik для грузового транспорта и автопарков: дозировка по объёму, экономика на КАМАЗах и тягачах, методика контрольных замеров для юрлиц.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/)
 
-          [![Как Syntonik снижает расход топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+          [![Как Syntonik снижает расход топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
 Основы
 ### Как Syntonik снижает расход топлива
 
 Как Syntonik снижает расход топлива: очистка отложений, полнота сгорания, дожиг. Механизм действия добавки и что говорят замеры водителей —
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
 Готовы проверить результат?
 
@@ -170,8 +170,8 @@ Syntonik для грузового транспорта и автопарков:
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/syntonik-dlya-taksi/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/ · Syntonik · контакты: https://t.me/ecosyntonik

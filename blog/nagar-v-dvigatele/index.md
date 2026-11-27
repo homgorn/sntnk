@@ -1,6 +1,6 @@
 # Нагар в двигателе: причины, признаки и как убрать
 
-> Источник: https://syntonik.pages.dev/blog/nagar-v-dvigatele/
+> Источник: https://syntonik.r00m.ru/blog/nagar-v-dvigatele/
 > Нагар в двигателе: откуда берётся на поршне и клапанах, признаки (троение, расход, чек), способы удаления и профилактика при работе добавки Syntonik.
 
 
@@ -127,38 +127,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Лаковые отложения в топливной системе](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
+          [![Лаковые отложения в топливной системе](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
 
 Обслуживание
 ### Лаковые отложения в топливной системе
 
 Лаковые отложения в топливной системе: почему образуются, как влияют на расход и динамику, признаки загрязнения и методы очистки — в том чис
 
-[Читать статью →](https://syntonik.pages.dev/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
+[Читать статью →](https://syntonik.r00m.ru/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
 
-          [![Признаки загрязнённой топливной системы](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
+          [![Признаки загрязнённой топливной системы](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
 
 Обслуживание
 ### Признаки загрязнённой топливной системы
 
 Признаки засорённой топливной системы: выросший расход, троение, чек, вибрация, вялый разгон. Как отличить от поломок и что делать на первом
 
-[Читать статью →](https://syntonik.pages.dev/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
+[Читать статью →](https://syntonik.r00m.ru/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
 
-          [![Холодный запуск двигателя зимой](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/holodnyy-zapusk-zimoy/)
+          [![Холодный запуск двигателя зимой](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/holodnyy-zapusk-zimoy/)
 
 Обслуживание
 ### Холодный запуск двигателя зимой
 
 Холодный запуск зимой: почему трудно стартеру, как облегчить запуск, роль чистой топливной системы и добавки Syntonik, советы по зимней эксп
 
-[Читать статью →](https://syntonik.pages.dev/blog/holodnyy-zapusk-zimoy/)
+[Читать статью →](https://syntonik.r00m.ru/blog/holodnyy-zapusk-zimoy/)
 
 Готовы проверить результат?
 
@@ -166,8 +166,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/nagar-v-dvigatele/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/nagar-v-dvigatele/ · Syntonik · контакты: https://t.me/ecosyntonik

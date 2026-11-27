@@ -1,6 +1,6 @@
 # Сколько стоит обработка бака Syntonik: расчёт на литре
 
-> Источник: https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/
+> Источник: https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/
 > Сколько стоит обработать бак Syntonik: 2,2 ₽ на литр топлива, 88 ₽ на 40-литровый бак, 220 ₽ на 100 литров. Полный расчёт окупаемости.
 
 
@@ -66,7 +66,7 @@
 - ** 500 мл — 22 000 ₽:** 5 000 л, хватает легковому авто почти на год при городском пробеге;
 - ** 1 л — 22 000 ₽ в акционной фасовке:** 10 000 л, оптимум для такси и парка;
 - ** 5 и 10 л:** для коммерческого транспорта и котельных, цена уточняется у продавца.
-- Точные фасовки и наличие всегда на [странице контактов](https://syntonik.pages.dev/kontakty/).
+- Точные фасовки и наличие всегда на [странице контактов](https://syntonik.r00m.ru/kontakty/).
 
 > Окупаемость наступает с первой же экономии: сброс расхода всего на 5% при 10 л/100 км и 1 000 км в месяц экономит 5 литров — это 340 ₽ против 220 ₽ затрат на дозу.
 
@@ -136,38 +136,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Экономия на 100 литрах топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+          [![Экономия на 100 литрах топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
 Экономия
 ### Экономия на 100 литрах топлива
 
 Сколько экономит Syntonik на 100 литрах: обработка 220 ₽, пример расчёта при 10% и 25% снижения расхода, чистая выгода в рублях за бак и за
 
-[Читать статью →](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
-          [![Как снизить расход топлива: 7 рабочих способов](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/)
+          [![Как снизить расход топлива: 7 рабочих способов](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/)
 
 Экономия
 ### Как снизить расход топлива: 7 рабочих способов
 
 Как снизить расход топлива: 7 способов — чистая топливная система, стиль езды, давление в шинах, своевременное ТО, зимние режимы. С каким эф
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/)
 
-          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка Syntonik: сколько лить на бак
 
 Дозировка Syntonik: 1 мл на 10 литров топлива. Таблица на 50 и 100 литров, расчёт для бензина, дизеля, мазута и ГБО, сколько добавки хватает
 
-[Читать статью →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Готовы проверить результат?
 
@@ -175,8 +175,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/ · Syntonik · контакты: https://t.me/ecosyntonik

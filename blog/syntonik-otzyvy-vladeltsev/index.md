@@ -1,6 +1,6 @@
 # Отзывы владельцев о Syntonik: обзор замеров и видео
 
-> Источник: https://syntonik.pages.dev/blog/syntonik-otzyvy-vladeltsev/
+> Источник: https://syntonik.r00m.ru/blog/syntonik-otzyvy-vladeltsev/
 > Обзор отзывов о Syntonik: 18+ автомобилей, замеры расхода до и после, видеоотзывы и эндоскопия. Где смотреть полную подборку и как оценивать цифры.
 
 
@@ -22,7 +22,7 @@
 
 ## Видео и первоисточник
 
-Шесть видеоотзывов доступны прямо на [странице отзывов](https://syntonik.pages.dev/otzyvy/): запись с одометром, показания до и после, комментарии владельцев. Плюс живые эмбеды постов из Telegram — их можно смотреть, не покидая сайт.
+Шесть видеоотзывов доступны прямо на [странице отзывов](https://syntonik.r00m.ru/otzyvy/): запись с одометром, показания до и после, комментарии владельцев. Плюс живые эмбеды постов из Telegram — их можно смотреть, не покидая сайт.
 
 ## Как оценивать цифры честно
 
@@ -36,7 +36,7 @@
 
 ## Где смотреть полную подборку
 
-Страница [«Отзывы»](https://syntonik.pages.dev/otzyvy/) содержит текстовые карточки с цифрами, видеозамеры и эмбеды из канала. Там же — статистика: 18+ автомобилей, 6 видео, до 35% снижения расхода.
+Страница [«Отзывы»](https://syntonik.r00m.ru/otzyvy/) содержит текстовые карточки с цифрами, видеозамеры и эмбеды из канала. Там же — статистика: 18+ автомобилей, 6 видео, до 35% снижения расхода.
 
 ## Как устроена страница отзывов
 
@@ -53,7 +53,7 @@
 
 ## Что пишут критики
 
-Негативные комментарии в основном двух типов. Первый: «не заметил разницы» — обычно это один бак, трасса или замер по мгновенному расходу. Второй: «дороже, чем ожидал» — тут важна фасовка: тест на 100 мл и постоянная работа на парке считаются по-разному. Обе претензии разбираются в разделе [когда виден эффект](https://syntonik.pages.dev/blog/kogda-viden-effekt-syntonik/) и [сколько стоит обработка](https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/).
+Негативные комментарии в основном двух типов. Первый: «не заметил разницы» — обычно это один бак, трасса или замер по мгновенному расходу. Второй: «дороже, чем ожидал» — тут важна фасовка: тест на 100 мл и постоянная работа на парке считаются по-разному. Обе претензии разбираются в разделе [когда виден эффект](https://syntonik.r00m.ru/blog/kogda-viden-effekt-syntonik/) и [сколько стоит обработка](https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/).
 
 - ** Честный отзыв содержит:** пробег, маршрут, число баков, методику расчёта;
 - ** Сомнительный отзыв:** «стал как новый», без цифр и условий;
@@ -64,7 +64,7 @@
 
 ## Какие машины представлены в замерах
 
-В подборке — японские кроссоверы и седаны (RAV4, Prado, Camry), корейские (Haval, Kia), немецкие (VW, Porsche), отечественные (Vesta, ГАЗель) и коммерческий транспорт (КАМАЗ, Mercedes). Разброс моторов — от 1,6 л атмосферника до 4,5 л турбодизеля, то есть условия сравнимы с большинством задач частного владельца и парка. Полная карточечная база — на [странице отзывов](https://syntonik.pages.dev/otzyvy/).
+В подборке — японские кроссоверы и седаны (RAV4, Prado, Camry), корейские (Haval, Kia), немецкие (VW, Porsche), отечественные (Vesta, ГАЗель) и коммерческий транспорт (КАМАЗ, Mercedes). Разброс моторов — от 1,6 л атмосферника до 4,5 л турбодизеля, то есть условия сравнимы с большинством задач частного владельца и парка. Полная карточечная база — на [странице отзывов](https://syntonik.r00m.ru/otzyvy/).
 
 ## Требования к публикации замера
 
@@ -112,7 +112,7 @@
 ## Источники и материалы
 
 1. [Отзывы и замеры: Telegram-канал](https://t.me/ecosyntonik)
-2. [Страница отзывов сайта](https://syntonik.pages.dev/otzyvy/)
+2. [Страница отзывов сайта](https://syntonik.r00m.ru/otzyvy/)
 3. [Публикация о расходе](https://avtosliv.ru/news/?n=syntonic-prisadka-novogo-pokoleniya-menyaet-rashod-otzyvy)
 
 А
@@ -120,38 +120,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Эндоскопия двигателя: проверка до и после](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/endoskopiya-dvigatelya-do-i-posle/)
+          [![Эндоскопия двигателя: проверка до и после](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/endoskopiya-dvigatelya-do-i-posle/)
 
 Кейсы
 ### Эндоскопия двигателя: проверка до и после
 
 Эндоскопия двигателя до и после применения Syntonik: как проходит осмотр, что видно на поршне и клапанах, реальные снимки после 3000 км проб
 
-[Читать статью →](https://syntonik.pages.dev/blog/endoskopiya-dvigatelya-do-i-posle/)
+[Читать статью →](https://syntonik.r00m.ru/blog/endoskopiya-dvigatelya-do-i-posle/)
 
-          [![Как Syntonik снижает расход топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+          [![Как Syntonik снижает расход топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
 Основы
 ### Как Syntonik снижает расход топлива
 
 Как Syntonik снижает расход топлива: очистка отложений, полнота сгорания, дожиг. Механизм действия добавки и что говорят замеры водителей —
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
-          [![Что такое Syntonik: состав, принцип работы и виды](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/chto-tako-syntonik/)
+          [![Что такое Syntonik: состав, принцип работы и виды](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/chto-tako-syntonik/)
 
 Основы
 ### Что такое Syntonik: состав, принцип работы и виды
 
 Syntonik — концентрированная добавка-модификатор топлива для бензина, дизеля, мазута и ГБО. Как работает состав, что входит в линейку и чем
 
-[Читать статью →](https://syntonik.pages.dev/blog/chto-tako-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/chto-tako-syntonik/)
 
 Готовы проверить результат?
 
@@ -159,8 +159,8 @@ Syntonik — концентрированная добавка-модифика�
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/syntonik-otzyvy-vladeltsev/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/syntonik-otzyvy-vladeltsev/ · Syntonik · контакты: https://t.me/ecosyntonik

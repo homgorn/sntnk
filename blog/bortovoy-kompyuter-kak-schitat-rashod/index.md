@@ -1,6 +1,6 @@
 # Бортовой компьютер: как правильно считать расход по БК
 
-> Источник: https://syntonik.pages.dev/blog/bortovoy-kompyuter-kak-schitat-rashod/
+> Источник: https://syntonik.r00m.ru/blog/bortovoy-kompyuter-kak-schitat-rashod/
 > Как правильно считать расход по бортовому компьютеру: средний расход, сброс trip, мгновенный расход. Почему показания БК врут и как их сравнивать корректно.
 
 
@@ -67,7 +67,7 @@
 
 ## Когда бортовик можно игнорировать
 
-На старых автомобилях с ручным вводом расстояния, на машинах после замены ЭБУ и на всех случаях, когда датчик уровня менялся — показания уровня бака будут врать, а вместе с ними и производные. В таких ситуациях остаётся классический метод: литры с чека делить на километры по одометру, как описано в статье [как проверять расход](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/).
+На старых автомобилях с ручным вводом расстояния, на машинах после замены ЭБУ и на всех случаях, когда датчик уровня менялся — показания уровня бака будут врать, а вместе с ними и производные. В таких ситуациях остаётся классический метод: литры с чека делить на километры по одометру, как описано в статье [как проверять расход](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/).
 
 ### Полезная функция: расход «с последней заправки»
 
@@ -131,38 +131,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Как проверять расход топлива до и после](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+          [![Как проверять расход топлива до и после](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Инструкции
 ### Как проверять расход топлива до и после
 
 Как проверить расход топлива с Syntonik: методика замера по одометру и АЗС, как убрать погрешность бортового компьютера, чек-лист для сравне
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
-          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка Syntonik: сколько лить на бак
 
 Дозировка Syntonik: 1 мл на 10 литров топлива. Таблица на 50 и 100 литров, расчёт для бензина, дизеля, мазута и ГБО, сколько добавки хватает
 
-[Читать статью →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
-          [![Как применять Syntonik: пошаговая инструкция](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/kak-primenyat-syntonik/)
+          [![Как применять Syntonik: пошаговая инструкция](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/kak-primenyat-syntonik/)
 
 Инструкции
 ### Как применять Syntonik: пошаговая инструкция
 
 Как применять Syntonik: пошаговая инструкция — когда заливать, в какой порядок заправляться, сколько ездить до первого замера и как фиксиров
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-primenyat-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-primenyat-syntonik/)
 
 Готовы проверить результат?
 
@@ -170,8 +170,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/bortovoy-kompyuter-kak-schitat-rashod/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/bortovoy-kompyuter-kak-schitat-rashod/ · Syntonik · контакты: https://t.me/ecosyntonik

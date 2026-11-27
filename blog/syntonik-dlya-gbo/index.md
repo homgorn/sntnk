@@ -1,6 +1,6 @@
 # Syntonik для ГБО: дозировка и особенности газовых систем
 
-> Источник: https://syntonik.pages.dev/blog/syntonik-dlya-gbo/
+> Источник: https://syntonik.r00m.ru/blog/syntonik-dlya-gbo/
 > Syntonik для ГБО и сжиженного газа: как вносить дозировку в газобаллонные системы, маркировка NG, особенности обслуживания редуктора и форсунок.
 
 
@@ -121,38 +121,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Syntonik для бензиновых двигателей](https://syntonik.pages.dev/assets/img/hero/fuel-products.png)](https://syntonik.pages.dev/blog/syntonik-dlya-benzina/)
+          [![Syntonik для бензиновых двигателей](https://syntonik.r00m.ru/assets/img/hero/fuel-products.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-benzina/)
 
 Типы топлива
 ### Syntonik для бензиновых двигателей
 
 Syntonik для бензиновых двигателей: работа с инжектором, GDI и TSI, дозировка 1 мл на 10 л, эффект по отзывам владельцев и сроки проявления.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-benzina/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-benzina/)
 
-          [![Syntonik для дизельного топлива](https://syntonik.pages.dev/assets/img/hero/tiguan.png)](https://syntonik.pages.dev/blog/syntonik-dlya-dizelya/)
+          [![Syntonik для дизельного топлива](https://syntonik.r00m.ru/assets/img/hero/tiguan.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-dizelya/)
 
 Типы топлива
 ### Syntonik для дизельного топлива
 
 Syntonik для дизельных двигателей: работа с ТНВД и Common Rail, дозировка, почему эффект проявляется после 300 км, замеры на дизельных автом
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-dizelya/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-dizelya/)
 
-          [![Syntonik для мазута и топочного топлива](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/syntonik-dlya-mazuta/)
+          [![Syntonik для мазута и топочного топлива](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/syntonik-dlya-mazuta/)
 
 Типы топлива
 ### Syntonik для мазута и топочного топлива
 
 Syntonik для мазута и топочного топлива: дозировка, применение в котельных и на промышленном транспорте, влияние на полноту сгорания и расхо
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-mazuta/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-mazuta/)
 
 Готовы проверить результат?
 
@@ -160,8 +160,8 @@ Syntonik для мазута и топочного топлива: дозиро�
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/syntonik-dlya-gbo/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/syntonik-dlya-gbo/ · Syntonik · контакты: https://t.me/ecosyntonik

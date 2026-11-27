@@ -1,10 +1,20 @@
 # Отзывы о Syntonik: реальные замеры расхода и видеоотзывы
 
-> Источник: https://syntonik.pages.dev/otzyvy/
+> Источник: https://syntonik.r00m.ru/otzyvy/
 > Реальные отзывы владельцев о добавке Syntonik: замеры расхода до и после на 18+ автомобилях, видеоотзывы и эмбеды из Telegram-канала. КАМАЗ, RAV4, Веста, Cayenne, Haval и другие.
 
 
 Реальные люди · Реальные замеры
+
+Syntonik в otzyvy — добавка к топливу с доставкой. 1–3 дня. Дозировка 1 мл на 10 л, экономия до 35% по замерам. Цены от 12 600 ₽. Продавец ИП Трухачев А.В., ИНН 590600754890. Адрес пункта выдачи — на странице «Где купить».
+
+| Город | Доставка |
+|---|---|
+| otzyvy | 1–3 дня |
+
+  Дозировка1 мл на 10 лФасовки100 мл — 12 600 ₽; 500 мл и 1 л — 22 000 ₽Экономиядо 35%%
+
+Реквизиты продавца подтверждены в [контактах](https://syntonik.r00m.ru/kontakty/); адреса ПВЗ — [на карте городов](https://syntonik.r00m.ru/gde-kupit/).
 
 Замеры расхода до и после применения — на реальном пробеге и сопоставимых маршрутах. Источник всех публикаций — открытый Telegram-канал [@ecosyntonik](https://t.me/ecosyntonik).
 
@@ -180,8 +190,8 @@ Lexus RX 300 2.0 турбо
 
 Зафиксируйте расход до применения, пройдите 2–3 бака с Syntonik и сравните показатели на тех же условиях.
 
-          [Заказать Syntonik →](https://syntonik.pages.dev/kontakty/#order)
+          [Заказать Syntonik →](https://syntonik.r00m.ru/kontakty/#order)
           [Все отзывы в Telegram](https://t.me/ecosyntonik)
 
 ---
-Страница: https://syntonik.pages.dev/otzyvy/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/otzyvy/ · Syntonik · контакты: https://t.me/ecosyntonik

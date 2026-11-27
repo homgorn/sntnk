@@ -1,6 +1,6 @@
 {
   "_comment": "Пункты выдачи Syntonik. ДАННЫЕ ИЗ RESEARCH, НЕ ВЫДУМЫВАТЬ: все адреса подтверждены OpenStreetMap и проверяемы по ссылке 'osm'. Пересобрать: python tools/build_locations.py && python tools/build_local.py",
-  "_generated_at": "2026-10-12",
+  "_generated_at": "2026-11-27",
   "_provenance": "адреса/координаты — из OSM (сообщено, проверяемо); ПВЗ СДЭК меняются, актуальную точку подтверждаем при заказе",
   "_picker_cdek": "https://www.cdek.ru/ru/offices/map/",
   "_picker_kit": "https://kk-kit.ru/",

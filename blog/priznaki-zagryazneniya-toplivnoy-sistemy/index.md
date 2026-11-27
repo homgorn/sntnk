@@ -1,6 +1,6 @@
 # Признаки загрязнённой топливной системы: чек, троение, расход
 
-> Источник: https://syntonik.pages.dev/blog/priznaki-zagryazneniya-toplivnoy-sistemy/
+> Источник: https://syntonik.r00m.ru/blog/priznaki-zagryazneniya-toplivnoy-sistemy/
 > Признаки засорённой топливной системы: выросший расход, троение, чек, вибрация, вялый разгон. Как отличить от поломок и что делать на первом этапе.
 
 
@@ -68,7 +68,7 @@
 
 ## Когда начинать профилактику
 
-Оптимальная точка — 60–80 тыс. км либо сразу после смены АЗС «с сомнительным качеством». Если пробег уже перевалил за 150 тыс., начните с диагностики (свечи, коды, давление), а дальше работайте по инструкции: [как применять](https://syntonik.pages.dev/blog/kak-primenyat-syntonik/). Профилактическая доза 1 мл на 10 л на этом этапе обойдётся в те же 2,2 ₽ на литр и уберёт годовой слой.
+Оптимальная точка — 60–80 тыс. км либо сразу после смены АЗС «с сомнительным качеством». Если пробег уже перевалил за 150 тыс., начните с диагностики (свечи, коды, давление), а дальше работайте по инструкции: [как применять](https://syntonik.r00m.ru/blog/kak-primenyat-syntonik/). Профилактическая доза 1 мл на 10 л на этом этапе обойдётся в те же 2,2 ₽ на литр и уберёт годовой слой.
 
 ## Фильтры: когда и что менять
 
@@ -126,38 +126,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Лаковые отложения в топливной системе](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
+          [![Лаковые отложения в топливной системе](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
 
 Обслуживание
 ### Лаковые отложения в топливной системе
 
 Лаковые отложения в топливной системе: почему образуются, как влияют на расход и динамику, признаки загрязнения и методы очистки — в том чис
 
-[Читать статью →](https://syntonik.pages.dev/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
+[Читать статью →](https://syntonik.r00m.ru/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
 
-          [![Свечи зажигания: как понять, что пора менять](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/svechi-zazhiganiya-proverka/)
+          [![Свечи зажигания: как понять, что пора менять](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/svechi-zazhiganiya-proverka/)
 
 Обслуживание
 ### Свечи зажигания: как понять, что пора менять
 
 Свечи зажигания: признаки износа, цвет электрода, нагар и потёки. Как проверить свечи самостоятельно и как состояние свечей связано с расход
 
-[Читать статью →](https://syntonik.pages.dev/blog/svechi-zazhiganiya-proverka/)
+[Читать статью →](https://syntonik.r00m.ru/blog/svechi-zazhiganiya-proverka/)
 
-          [![Холодный запуск двигателя зимой](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/holodnyy-zapusk-zimoy/)
+          [![Холодный запуск двигателя зимой](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/holodnyy-zapusk-zimoy/)
 
 Обслуживание
 ### Холодный запуск двигателя зимой
 
 Холодный запуск зимой: почему трудно стартеру, как облегчить запуск, роль чистой топливной системы и добавки Syntonik, советы по зимней эксп
 
-[Читать статью →](https://syntonik.pages.dev/blog/holodnyy-zapusk-zimoy/)
+[Читать статью →](https://syntonik.r00m.ru/blog/holodnyy-zapusk-zimoy/)
 
 Готовы проверить результат?
 
@@ -165,8 +165,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/priznaki-zagryazneniya-toplivnoy-sistemy/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/priznaki-zagryazneniya-toplivnoy-sistemy/ · Syntonik · контакты: https://t.me/ecosyntonik

@@ -1,6 +1,6 @@
 # Как выбрать объём Syntonik: 250 мл, 500 мл, 1 л или 10 л
 
-> Источник: https://syntonik.pages.dev/blog/kak-vybrat-obem-syntonik/
+> Источник: https://syntonik.r00m.ru/blog/kak-vybrat-obem-syntonik/
 > Как выбрать объём Syntonik под свой пробег: расчёт фасовки от 250 мл до 10 л, сколько заправок хватает, что выгоднее для водителя и для автопарка.
 
 
@@ -67,7 +67,7 @@
 
 ## Типичные ошибки выбора
 
-Первая — брать литр «впрок», а потом обнаруживать, что через год до конца срока годности осталась половина. Вторая — покупать самую маленькую фасовку регулярно и переплачивать за упаковку. Третья — путать дозировку по баку и по фактическому пробегу: считать надо от литров, залитых в бак, а не от километров на одометре. Если сомневаетесь — напишите продавцу, [контакты здесь](https://syntonik.pages.dev/kontakty/), расчёт делается за пару минут.
+Первая — брать литр «впрок», а потом обнаруживать, что через год до конца срока годности осталась половина. Вторая — покупать самую маленькую фасовку регулярно и переплачивать за упаковку. Третья — путать дозировку по баку и по фактическому пробегу: считать надо от литров, залитых в бак, а не от километров на одометре. Если сомневаетесь — напишите продавцу, [контакты здесь](https://syntonik.r00m.ru/kontakty/), расчёт делается за пару минут.
 
 ## Расчёт для нерегулярных поездок
 
@@ -134,38 +134,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Где купить Syntonik и как не купить подделку](https://syntonik.pages.dev/assets/img/hero/catalog-lab.jpg)](https://syntonik.pages.dev/blog/gde-kupit-syntonik/)
+          [![Где купить Syntonik и как не купить подделку](https://syntonik.r00m.ru/assets/img/hero/catalog-lab.jpg)](https://syntonik.r00m.ru/blog/gde-kupit-syntonik/)
 
 Выбор
 ### Где купить Syntonik и как не купить подделку
 
 Где купить Syntonik: официальный сайт, Telegram-канал, телефон и почта. Признаки настоящего продукта, документы, проверка продавца и порядок
 
-[Читать статью →](https://syntonik.pages.dev/blog/gde-kupit-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/gde-kupit-syntonik/)
 
-          [![Как выбирать присадку для топлива](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/)
+          [![Как выбирать присадку для топлива](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/)
 
 Выбор
 ### Как выбирать присадку для топлива
 
 Как выбрать присадку в топливо: 5 критериев — документы, дозировка, методика замеров, прозрачность состава и отзывы с цифрами. На что смотре
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/)
 
-          [![Цены на Syntonik 2026](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+          [![Цены на Syntonik 2026](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Цены
 ### Цены на Syntonik 2026
 
 Актуальные цены на Syntonik 2026: 500 мл — 12 600 ₽, 1 л — 22 000 ₽, 5 л — 110 000 ₽, 10 л — 220 000 ₽. Расчёт стоимости обработки и сравнен
 
-[Читать статью →](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[Читать статью →](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Готовы проверить результат?
 
@@ -173,8 +173,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/kak-vybrat-obem-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/kak-vybrat-obem-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik

@@ -1,6 +1,6 @@
 # Когда виден эффект от Syntonik: сроки для бензина и дизеля
 
-> Источник: https://syntonik.pages.dev/blog/kogda-viden-effekt-syntonik/
+> Источник: https://syntonik.r00m.ru/blog/kogda-viden-effekt-syntonik/
 > Когда виден эффект от Syntonik: на первом баке для бензина, после 300 км для дизеля. От чего зависит скорость результата и почему эффект растёт с пробегом.
 
 
@@ -67,7 +67,7 @@
 
 ## Как понять, что эффект уже есть
 
-Три признака, которые видны без приборов. Первое: на светофоре машина начинает трогаться раньше — педаль отвечает без задержки. Второе: холостые обороты держатся ровнее, без просадок при включении кондиционера. Третье: между заправками увеличивается пробег при том же стиле вождения. Если всё три на месте — можно переходить к формальному замеру по методике из статьи [как проверять расход](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/).
+Три признака, которые видны без приборов. Первое: на светофоре машина начинает трогаться раньше — педаль отвечает без задержки. Второе: холостые обороты держатся ровнее, без просадок при включении кондиционера. Третье: между заправками увеличивается пробег при том же стиле вождения. Если всё три на месте — можно переходить к формальному замеру по методике из статьи [как проверять расход](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/).
 
 ### Когда стоит остановиться и проверить машину
 
@@ -114,38 +114,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Как применять Syntonik: пошаговая инструкция](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/kak-primenyat-syntonik/)
+          [![Как применять Syntonik: пошаговая инструкция](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/kak-primenyat-syntonik/)
 
 Инструкции
 ### Как применять Syntonik: пошаговая инструкция
 
 Как применять Syntonik: пошаговая инструкция — когда заливать, в какой порядок заправляться, сколько ездить до первого замера и как фиксиров
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-primenyat-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-primenyat-syntonik/)
 
-          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка Syntonik: сколько лить на бак
 
 Дозировка Syntonik: 1 мл на 10 литров топлива. Таблица на 50 и 100 литров, расчёт для бензина, дизеля, мазута и ГБО, сколько добавки хватает
 
-[Читать статью →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
-          [![Как проверять расход топлива до и после](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+          [![Как проверять расход топлива до и после](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Инструкции
 ### Как проверять расход топлива до и после
 
 Как проверить расход топлива с Syntonik: методика замера по одометру и АЗС, как убрать погрешность бортового компьютера, чек-лист для сравне
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Готовы проверить результат?
 
@@ -153,8 +153,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/kogda-viden-effekt-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/kogda-viden-effekt-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik

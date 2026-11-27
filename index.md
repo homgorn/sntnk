@@ -1,17 +1,30 @@
 # Syntonik — добавка к топливу: экономия до 35% | Официальный сайт
 
-> Источник: https://syntonik.pages.dev/
+> Источник: https://syntonik.r00m.ru/
 > Syntonik — концентрированная добавка к топливу для бензина, дизеля, мазута и ГБО. Снижает расход до 35%, очищает топливную систему: цены, калькулятор и отзывы.
 
 
-![Syntonik — концентрированная добавка к топливу: канистра и лабораторный тест](https://syntonik.pages.dev/assets/img/hero/hero.jpg)
+![Syntonik — концентрированная добавка к топливу: канистра и лабораторный тест](https://syntonik.r00m.ru/assets/img/hero/hero.jpg)
 
 Топливные решения нового поколения
+
+Syntonik — концентрированная добавка к топливу для бензина, дизеля, мазута и ГБО. Снижает расход до 35%, очищает топливную систему: цены, калькулятор и отзывы.
+
+| Параметр | Значение |
+|---|---|
+| Дозировка | 1 мл на 10 л топлива |
+| Экономия | до 35%% по замерам продавца |
+| Цена | от 12 600 ₽ за 100 мл |
+| Доставка | СДЭК, Почта России, ТК КИТ |
+
+  ПроизводительООО «Торговый дом Элемент»ПродавецИП Трухачев А.В., ИНН 590600754890Документыпротоколы ТСБ-100 и ТСД-100
+
+Первоисточник: [ТР ТС 013/2011](https://docs.cntd.ru/document/910222137) · [реквизиты продавца](https://syntonik.r00m.ru/kontakty/)
 
 Помогает снизить расход и поддерживать топливную систему в чистоте
 
           Выбрать объём →
-          [Реальные отзывы](https://syntonik.pages.dev/otzyvy/)
+          [Реальные отзывы](https://syntonik.r00m.ru/otzyvy/)
 
           Экономия топлива
           Защита системы
@@ -35,7 +48,7 @@
 
 Средние розничные цены по данным открытого мониторинга АЗС.
 
-          ![Очередь на автозаправочной станции — рост цен на топливо](https://syntonik.pages.dev/assets/img/hero/market.jpg)
+          ![Очередь на автозаправочной станции — рост цен на топливо](https://syntonik.r00m.ru/assets/img/hero/market.jpg)
 
 Добавка к топливу
 
@@ -101,7 +114,7 @@
 
 Чем больше пробег — тем чище система и заметнее результат.
 
-          ![Схема прохождения состава: топливный бак — топливная система — двигатель](https://syntonik.pages.dev/assets/img/hero/car-diagram.png)
+          ![Схема прохождения состава: топливный бак — топливная система — двигатель](https://syntonik.r00m.ru/assets/img/hero/car-diagram.png)
 
 Технологии чистого движения
 
@@ -192,31 +205,31 @@
 
 Результаты лабораторных исследований
 
-[Смотреть документ ↗](https://syntonik.pages.dev/assets/img/hero/test-report.png)
+[Смотреть документ ↗](https://syntonik.r00m.ru/assets/img/hero/test-report.png)
 
 ### Сертификат соответствия
 
 Подтверждение качества и безопасности
 
-[Смотреть документ ↗](https://syntonik.pages.dev/assets/img/hero/certificate.png)
+[Смотреть документ ↗](https://syntonik.r00m.ru/assets/img/hero/certificate.png)
 
 ### Паспорт безопасности
 
 Условия безопасного обращения
 
-[Смотреть документ ↗](https://syntonik.pages.dev/assets/img/hero/safety-passport.png)
+[Смотреть документ ↗](https://syntonik.r00m.ru/assets/img/hero/safety-passport.png)
 
 ### Инструкция по применению
 
 Дозировка, смешивание, хранение
 
-[Смотреть документ ↗](https://syntonik.pages.dev/assets/img/hero/instructions.png)
+[Смотреть документ ↗](https://syntonik.r00m.ru/assets/img/hero/instructions.png)
 
-        ![Сделано в России](https://syntonik.pages.dev/assets/img/landing/made-in-russia-full_.svg)
+        ![Сделано в России](https://syntonik.r00m.ru/assets/img/landing/made-in-russia-full_.svg)
 
 ** Производство в России** ООО «Торговый дом Элемент», Самара
 
-        [Заказать →](https://syntonik.pages.dev/kontakty/)
+        [Заказать →](https://syntonik.r00m.ru/kontakty/)
 
 Каталог
 
@@ -224,35 +237,35 @@
 
 Одна дозировка — разные объёмы под ваш расход топлива.
 
-![Syntonik 250 мл](https://syntonik.pages.dev/assets/img/hero/gasoline-250.png)
+![Syntonik 250 мл](https://syntonik.r00m.ru/assets/img/hero/gasoline-250.png)
 
             250 млдо 2 500 л топлива
             Нет в продаже
-            [Спросить](https://syntonik.pages.dev/kontakty/)
+            [Спросить](https://syntonik.r00m.ru/kontakty/)
 
-![Syntonik 500 мл](https://syntonik.pages.dev/assets/img/hero/gasoline-500.png)
+![Syntonik 500 мл](https://syntonik.r00m.ru/assets/img/hero/gasoline-500.png)
 
             500 млдо 5 000 л топлива
             12 600 ₽
-            [Заказать](https://syntonik.pages.dev/kontakty/#order)
+            [Заказать](https://syntonik.r00m.ru/kontakty/#order)
 
-![Syntonik 1 литр](https://syntonik.pages.dev/assets/img/hero/gasoline-1000.png)
+![Syntonik 1 литр](https://syntonik.r00m.ru/assets/img/hero/gasoline-1000.png)
 
             1 лдо 10 000 л топлива
             22 000 ₽
-            [Заказать](https://syntonik.pages.dev/kontakty/#order)
+            [Заказать](https://syntonik.r00m.ru/kontakty/#order)
 
-![Syntonik 5 литров](https://syntonik.pages.dev/assets/img/hero/gasoline-5000.png)
+![Syntonik 5 литров](https://syntonik.r00m.ru/assets/img/hero/gasoline-5000.png)
 
             5 лдо 50 000 л топлива
             110 000 ₽
-            [Заказать](https://syntonik.pages.dev/kontakty/#order)
+            [Заказать](https://syntonik.r00m.ru/kontakty/#order)
 
-![Syntonik 10 литров](https://syntonik.pages.dev/assets/img/hero/gasoline-10000.png)
+![Syntonik 10 литров](https://syntonik.r00m.ru/assets/img/hero/gasoline-10000.png)
 
             10 лдо 100 000 л топлива
             220 000 ₽
-            [Заказать](https://syntonik.pages.dev/kontakty/#order)
+            [Заказать](https://syntonik.r00m.ru/kontakty/#order)
 
 Также доступны объёмы 2 л — 44 000 ₽, 3 л — 66 000 ₽ и 4 л — 88 000 ₽. Условия и стоимость доставки согласуются до оплаты заказа.
 
@@ -270,7 +283,7 @@
 - Используйте модификатор по инструкции
 - Сравните результат на постоянном пробеге
 
-          [Как проверять расход →](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+          [Как проверять расход →](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Реальные люди. Реальные результаты
 
@@ -278,7 +291,7 @@
 
 Расход до и после применения — на реальном пробеге и сопоставимых маршрутах.
 
-![Toyota Camry — замер расхода с Syntonik](https://syntonik.pages.dev/assets/img/hero/camry.png)
+![Toyota Camry — замер расхода с Syntonik](https://syntonik.r00m.ru/assets/img/hero/camry.png)
 
             Бензин · легковой автомобиль
 
@@ -296,7 +309,7 @@
 
 Результат** на маршруте**
 
-![Volkswagen Tiguan — замер расхода с Syntonik](https://syntonik.pages.dev/assets/img/hero/tiguan.png)
+![Volkswagen Tiguan — замер расхода с Syntonik](https://syntonik.r00m.ru/assets/img/hero/tiguan.png)
 
             Дизель · кроссовер
 
@@ -314,7 +327,7 @@
 
 Результат** смешанный**
 
-![ГАЗель Next — замер расхода с Syntonik](https://syntonik.pages.dev/assets/img/hero/gazelle.png)
+![ГАЗель Next — замер расхода с Syntonik](https://syntonik.r00m.ru/assets/img/hero/gazelle.png)
 
             Коммерческий транспорт · лёгкий грузовик
 
@@ -376,7 +389,7 @@
 
 ** Как заказать?**
 
-Выберите тип топлива и нужный объём в каталоге и оставьте заявку в [контактах](https://syntonik.pages.dev/kontakty/).
+Выберите тип топлива и нужный объём в каталоге и оставьте заявку в [контактах](https://syntonik.r00m.ru/kontakty/).
 
 Готовы попробовать
 
@@ -386,7 +399,7 @@
 
             БензинДизельМазутГБО
 
-          [Выбрать объём →](https://syntonik.pages.dev/kontakty/#order)
+          [Выбрать объём →](https://syntonik.r00m.ru/kontakty/#order)
 
 Реальные отзывы
 
@@ -418,7 +431,7 @@ Toyota RAV4 2.0
 
 −2,9 л[Источник: Telegram ↗](https://t.me/ecosyntonik/47)
 
-[Все отзывы и видеоотзывы →](https://syntonik.pages.dev/otzyvy/)
+[Все отзывы и видеоотзывы →](https://syntonik.r00m.ru/otzyvy/)
 
 Блог
 
@@ -426,34 +439,34 @@ Toyota RAV4 2.0
 
 Инструкции, методика замеров, разбор состава и кейсы реальных владельцев.
 
-          [![Дозировка Syntonik на бак топлива](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+          [![Дозировка Syntonik на бак топлива](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкция · 8 мин
 ### Дозировка Syntonik: сколько лить на бак
 
 Сколько миллилитров на 50 и 100 литров, чем отличается дозировка для бензина, дизеля, мазута и ГБО.
 
-[Читать статью →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
-          [![Замер расхода топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+          [![Замер расхода топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Методика · 7 мин
 ### Как проверять расход до и после
 
 Пошаговая методика честного замера: как убрать погрешность и увидеть реальную разницу.
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
-          [![Лаборатория топливных испытаний](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+          [![Лаборатория топливных испытаний](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
 Технология · 9 мин
 ### Как Syntonik снижает расход топлива
 
 Что происходит в топливной системе: очистка отложений, полнота сгорания и экономия до 35%.
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
-[Все статьи блога →](https://syntonik.pages.dev/blog/)
+[Все статьи блога →](https://syntonik.r00m.ru/blog/)
 
 Готовы начать
 
@@ -461,8 +474,8 @@ Toyota RAV4 2.0
 
 Подберём объём под ваш пробег, ответим на вопросы и поможем оформить заказ. Консультация бесплатна.
 
-          [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
+          [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
           [Канал в Telegram](https://t.me/ecosyntonik)
 
 ---
-Страница: https://syntonik.pages.dev/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/ · Syntonik · контакты: https://t.me/ecosyntonik

@@ -1,6 +1,6 @@
 # Цены на Syntonik 2026: прайс по фасовкам 500 мл — 10 л
 
-> Источник: https://syntonik.pages.dev/blog/ceny-syntonik-2026/
+> Источник: https://syntonik.r00m.ru/blog/ceny-syntonik-2026/
 > Актуальные цены на Syntonik 2026: 500 мл — 12 600 ₽, 1 л — 22 000 ₽, 5 л — 110 000 ₽, 10 л — 220 000 ₽. Расчёт стоимости обработки и сравнение фасовок.
 
 
@@ -74,7 +74,7 @@
 
 ## Что входит в стоимость помимо продукта
 
-При заказе у официального поставщика вы получаете паспорт безопасности, инструкцию по дозировке для вашего типа топлива и консультацию по первому замеру. Эти документы — часть цены: без них вы работаете вслепую, а с ними повторяете методику, по которой снимали замеры на канале. Актуальный прайс и наличие всегда на [странице контактов](https://syntonik.pages.dev/kontakty/).
+При заказе у официального поставщика вы получаете паспорт безопасности, инструкцию по дозировке для вашего типа топлива и консультацию по первому замеру. Эти документы — часть цены: без них вы работаете вслепую, а с ними повторяете методику, по которой снимали замеры на канале. Актуальный прайс и наличие всегда на [странице контактов](https://syntonik.r00m.ru/kontakty/).
 
 ## От чего зависит цена в регионах
 
@@ -99,7 +99,7 @@
 4. Уточнить, входит ли паспорт безопасности и инструкция в посылку;
 5. Оплату проводить с чеком и документом, а не «на карту знакомому».
 
-Пять минут проверки защищают от перекупщиков и подделок лучше любого отзыва. Актуальные цены и наличие — на [странице контактов](https://syntonik.pages.dev/kontakty/), вопросы по опту — в [Telegram-канале](https://t.me/ecosyntonik).
+Пять минут проверки защищают от перекупщиков и подделок лучше любого отзыва. Актуальные цены и наличие — на [странице контактов](https://syntonik.r00m.ru/kontakty/), вопросы по опту — в [Telegram-канале](https://t.me/ecosyntonik).
 
 ## Частые вопросы
 
@@ -142,38 +142,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Экономия на 100 литрах топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+          [![Экономия на 100 литрах топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
 Экономия
 ### Экономия на 100 литрах топлива
 
 Сколько экономит Syntonik на 100 литрах: обработка 220 ₽, пример расчёта при 10% и 25% снижения расхода, чистая выгода в рублях за бак и за
 
-[Читать статью →](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
-          [![Как выбирать присадку для топлива](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/)
+          [![Как выбирать присадку для топлива](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/)
 
 Выбор
 ### Как выбирать присадку для топлива
 
 Как выбрать присадку в топливо: 5 критериев — документы, дозировка, методика замеров, прозрачность состава и отзывы с цифрами. На что смотре
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-vybirat-prisadku-dlya-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-vybirat-prisadku-dlya-topliva/)
 
-          [![Как снизить расход топлива: 7 рабочих способов](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/)
+          [![Как снизить расход топлива: 7 рабочих способов](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/)
 
 Экономия
 ### Как снизить расход топлива: 7 рабочих способов
 
 Как снизить расход топлива: 7 способов — чистая топливная система, стиль езды, давление в шинах, своевременное ТО, зимние режимы. С каким эф
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-snizit-rashod-topliva/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-snizit-rashod-topliva/)
 
 Готовы проверить результат?
 
@@ -181,8 +181,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/ceny-syntonik-2026/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/ceny-syntonik-2026/ · Syntonik · контакты: https://t.me/ecosyntonik

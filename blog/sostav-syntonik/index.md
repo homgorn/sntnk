@@ -1,6 +1,6 @@
 # Состав Syntonik и технология: что внутри добавки к топливу
 
-> Источник: https://syntonik.pages.dev/blog/sostav-syntonik/
+> Источник: https://syntonik.r00m.ru/blog/sostav-syntonik/
 > Состав Syntonik и принцип работы: активные компоненты модификатора, распыление через форсунки, дожиг топлива. Что известно о технологии продукта.
 
 
@@ -109,38 +109,38 @@ Syntonik — концентрат, а не раствор: активные ко
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Что такое Syntonik: состав, принцип работы и виды](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/chto-tako-syntonik/)
+          [![Что такое Syntonik: состав, принцип работы и виды](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/chto-tako-syntonik/)
 
 Основы
 ### Что такое Syntonik: состав, принцип работы и виды
 
 Syntonik — концентрированная добавка-модификатор топлива для бензина, дизеля, мазута и ГБО. Как работает состав, что входит в линейку и чем
 
-[Читать статью →](https://syntonik.pages.dev/blog/chto-tako-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/chto-tako-syntonik/)
 
-          [![Как Syntonik снижает расход топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+          [![Как Syntonik снижает расход топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
 Основы
 ### Как Syntonik снижает расход топлива
 
 Как Syntonik снижает расход топлива: очистка отложений, полнота сгорания, дожиг. Механизм действия добавки и что говорят замеры водителей —
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
-          [![Лаковые отложения в топливной системе](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
+          [![Лаковые отложения в топливной системе](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
 
 Обслуживание
 ### Лаковые отложения в топливной системе
 
 Лаковые отложения в топливной системе: почему образуются, как влияют на расход и динамику, признаки загрязнения и методы очистки — в том чис
 
-[Читать статью →](https://syntonik.pages.dev/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
+[Читать статью →](https://syntonik.r00m.ru/blog/lakovye-otlozheniya-v-toplivnoy-sisteme/)
 
 Готовы проверить результат?
 
@@ -148,8 +148,8 @@ Syntonik — концентрированная добавка-модифика�
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/sostav-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/sostav-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik

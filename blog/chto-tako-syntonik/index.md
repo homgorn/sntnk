@@ -1,6 +1,6 @@
 # Что такое Syntonik: состав, принцип работы и виды добавки к топливу
 
-> Источник: https://syntonik.pages.dev/blog/chto-tako-syntonik/
+> Источник: https://syntonik.r00m.ru/blog/chto-tako-syntonik/
 > Syntonik — концентрированная добавка-модификатор топлива для бензина, дизеля, мазута и ГБО. Как работает состав, что входит в линейку и чем он отличается от обычных присадок.
 
 
@@ -106,38 +106,38 @@ Syntonik — не «жидкость для бака» в привычном с�
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Состав Syntonik и технология добавки](https://syntonik.pages.dev/assets/img/hero/product-lab.jpg)](https://syntonik.pages.dev/blog/sostav-syntonik/)
+          [![Состав Syntonik и технология добавки](https://syntonik.r00m.ru/assets/img/hero/product-lab.jpg)](https://syntonik.r00m.ru/blog/sostav-syntonik/)
 
 Основы
 ### Состав Syntonik и технология добавки
 
 Состав Syntonik и принцип работы: активные компоненты модификатора, распыление через форсунки, дожиг топлива. Что известно о технологии прод
 
-[Читать статью →](https://syntonik.pages.dev/blog/sostav-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/sostav-syntonik/)
 
-          [![Как Syntonik снижает расход топлива](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+          [![Как Syntonik снижает расход топлива](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
 Основы
 ### Как Syntonik снижает расход топлива
 
 Как Syntonik снижает расход топлива: очистка отложений, полнота сгорания, дожиг. Механизм действия добавки и что говорят замеры водителей —
 
-[Читать статью →](https://syntonik.pages.dev/blog/kak-syntonik-snizhaet-raskhod/)
+[Читать статью →](https://syntonik.r00m.ru/blog/kak-syntonik-snizhaet-raskhod/)
 
-          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+          [![Дозировка Syntonik: сколько лить на бак](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка Syntonik: сколько лить на бак
 
 Дозировка Syntonik: 1 мл на 10 литров топлива. Таблица на 50 и 100 литров, расчёт для бензина, дизеля, мазута и ГБО, сколько добавки хватает
 
-[Читать статью →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать статью →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Готовы проверить результат?
 
@@ -145,8 +145,8 @@ Syntonik — не «жидкость для бака» в привычном с�
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/chto-tako-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/chto-tako-syntonik/ · Syntonik · контакты: https://t.me/ecosyntonik

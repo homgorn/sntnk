@@ -1,6 +1,6 @@
 # Политика обработки персональных данных и cookie — Syntonik
 
-> Источник: https://syntonik.pages.dev/cookies/
+> Источник: https://syntonik.r00m.ru/cookies/
 > Политика обработки персональных данных и использования cookie сайта Syntonik: какие данные собираются, зачем, как удалить согласие и куда писать по вопросам.
 
 
@@ -43,4 +43,4 @@
 >         удалите данные сайта в настройках браузера.
 
 ---
-Страница: https://syntonik.pages.dev/cookies/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/cookies/ · Syntonik · контакты: https://t.me/ecosyntonik

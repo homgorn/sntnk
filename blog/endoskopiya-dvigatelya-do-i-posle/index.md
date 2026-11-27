@@ -1,6 +1,6 @@
 # Эндоскопия двигателя до и после: как проверить результат визуально
 
-> Источник: https://syntonik.pages.dev/blog/endoskopiya-dvigatelya-do-i-posle/
+> Источник: https://syntonik.r00m.ru/blog/endoskopiya-dvigatelya-do-i-posle/
 > Эндоскопия двигателя до и после применения Syntonik: как проходит осмотр, что видно на поршне и клапанах, реальные снимки после 3000 км пробега.
 
 
@@ -132,38 +132,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Нагар в двигателе: причины и как убрать](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/nagar-v-dvigatele/)
+          [![Нагар в двигателе: причины и как убрать](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/nagar-v-dvigatele/)
 
 Обслуживание
 ### Нагар в двигателе: причины и как убрать
 
 Нагар в двигателе: откуда берётся на поршне и клапанах, признаки (троение, расход, чек), способы удаления и профилактика при работе добавки
 
-[Читать статью →](https://syntonik.pages.dev/blog/nagar-v-dvigatele/)
+[Читать статью →](https://syntonik.r00m.ru/blog/nagar-v-dvigatele/)
 
-          [![Отзывы владельцев о Syntonik: обзор замеров](https://syntonik.pages.dev/assets/img/hero/cases-lab.jpg)](https://syntonik.pages.dev/blog/syntonik-otzyvy-vladeltsev/)
+          [![Отзывы владельцев о Syntonik: обзор замеров](https://syntonik.r00m.ru/assets/img/hero/cases-lab.jpg)](https://syntonik.r00m.ru/blog/syntonik-otzyvy-vladeltsev/)
 
 Кейсы
 ### Отзывы владельцев о Syntonik: обзор замеров
 
 Обзор отзывов о Syntonik: 18+ автомобилей, замеры расхода до и после, видеоотзывы и эндоскопия. Где смотреть полную подборку и как оценивать
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-otzyvy-vladeltsev/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-otzyvy-vladeltsev/)
 
-          [![Признаки загрязнённой топливной системы](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
+          [![Признаки загрязнённой топливной системы](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
 
 Обслуживание
 ### Признаки загрязнённой топливной системы
 
 Признаки засорённой топливной системы: выросший расход, троение, чек, вибрация, вялый разгон. Как отличить от поломок и что делать на первом
 
-[Читать статью →](https://syntonik.pages.dev/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
+[Читать статью →](https://syntonik.r00m.ru/blog/priznaki-zagryazneniya-toplivnoy-sistemy/)
 
 Готовы проверить результат?
 
@@ -171,8 +171,8 @@
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/endoskopiya-dvigatelya-do-i-posle/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/endoskopiya-dvigatelya-do-i-posle/ · Syntonik · контакты: https://t.me/ecosyntonik

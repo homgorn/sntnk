@@ -1,6 +1,6 @@
 # Syntonik в Екатеринбурге: заказать добавку с доставкой — Свердловская область
 
-> Источник: https://syntonik.pages.dev/ekaterinburg/
+> Источник: https://syntonik.r00m.ru/ekaterinburg/
 > Добавка Syntonik в Екатеринбурге: доставка — ТК по Уралу 2–3 дня, пункт выдачи на карте города. Дозировка 1 мл на 10 л, цены от 12 600 ₽, замеры расхода до 35%. Продавец — ИП Тр
 
 
@@ -8,8 +8,8 @@
 
 Добавка к топливу с доставкой в город: ТК по Уралу 2–3 дня, пункт выдачи на карте города. Дозировка 1 мл на 10 л — около 2,2 ₽ на литр топлива.
 
-        [Заказать в Екатеринбурге →](https://syntonik.pages.dev/kontakty/#order)
-        [Замеры и отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Заказать в Екатеринбурге →](https://syntonik.r00m.ru/kontakty/#order)
+        [Замеры и отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 Локальные условия
 
@@ -60,32 +60,32 @@
 
 ## Читайте перед заказом
 
-[![Дозировка Syntonik: таблица на бак для города Екатеринбург](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[![Дозировка Syntonik: таблица на бак для города Екатеринбург](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка: сколько лить
 
 Таблица на бак любого объёма и порядок заливки.
 
-[Читать →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
-[![Цены на Syntonik 2026 для города Екатеринбург](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[![Цены на Syntonik 2026 для города Екатеринбург](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Цены
 ### Прайс 2026
 
 Стоимость обработки бака и сравнение фасовок.
 
-[Читать →](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[Читать →](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
-[![Отзывы и замеры расхода с Syntonik](https://syntonik.pages.dev/assets/img/hero/proof-lab.jpg)](https://syntonik.pages.dev/otzyvy/)
+[![Отзывы и замеры расхода с Syntonik](https://syntonik.r00m.ru/assets/img/hero/proof-lab.jpg)](https://syntonik.r00m.ru/otzyvy/)
 
 Замеры
 ### Отзывы с цифрами
 
 Замеры до и после на 18+ автомобилях.
 
-[Смотреть →](https://syntonik.pages.dev/otzyvy/)
+[Смотреть →](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/ekaterinburg/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/ekaterinburg/ · Syntonik · контакты: https://t.me/ecosyntonik

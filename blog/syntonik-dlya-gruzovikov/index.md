@@ -1,6 +1,6 @@
 # Syntonik для грузовиков и автопарков: расчёт на большом пробеге
 
-> Источник: https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/
+> Источник: https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/
 > Syntonik для грузового транспорта и автопарков: дозировка по объёму, экономика на КАМАЗах и тягачах, методика контрольных замеров для юрлиц.
 
 
@@ -133,38 +133,38 @@
             ** Андрей Трухачев**
             эксперт по топливной химии, поставщик Syntonik
 
-Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.pages.dev/kontakty/)
+Поставляет Syntonik с 2024 года, ведёт канал с замерами расхода, отвечает на вопросы по дозировке и применению на всех типах топлива. [Задать вопрос →](https://syntonik.r00m.ru/kontakty/)
 
 Читайте также
 
 ## Ещё материалы блога
 
-          [![Syntonik для такси и каршеринга](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/syntonik-dlya-taksi/)
+          [![Syntonik для такси и каршеринга](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/)
 
 Сегменты
 ### Syntonik для такси и каршеринга
 
 Syntonik для такси и каршеринга: дозировка, методика замеров при интенсивной эксплуатации, расчёт окупаемости при пробеге 3000+ км в месяц.
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-taksi/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-taksi/)
 
-          [![Syntonik для легковых автомобилей](https://syntonik.pages.dev/assets/img/hero/camry.png)](https://syntonik.pages.dev/blog/syntonik-dlya-legkovyh-avtomobiley/)
+          [![Syntonik для легковых автомобилей](https://syntonik.r00m.ru/assets/img/hero/camry.png)](https://syntonik.r00m.ru/blog/syntonik-dlya-legkovyh-avtomobiley/)
 
 Сегменты
 ### Syntonik для легковых автомобилей
 
 Syntonik для легковых авто: как работает в городе и на трассе, какие результаты даёт в смешанном цикле, замеры на популярных моделях и совет
 
-[Читать статью →](https://syntonik.pages.dev/blog/syntonik-dlya-legkovyh-avtomobiley/)
+[Читать статью →](https://syntonik.r00m.ru/blog/syntonik-dlya-legkovyh-avtomobiley/)
 
-          [![Сколько стоит обработка бака Syntonik](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/)
+          [![Сколько стоит обработка бака Syntonik](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/)
 
 Экономия
 ### Сколько стоит обработка бака Syntonik
 
 Сколько стоит обработать бак Syntonik: 2,2 ₽ на литр топлива, 88 ₽ на 40-литровый бак, 220 ₽ на 100 литров. Полный расчёт окупаемости.
 
-[Читать статью →](https://syntonik.pages.dev/blog/skolko-stoit-obrabotka-baka/)
+[Читать статью →](https://syntonik.r00m.ru/blog/skolko-stoit-obrabotka-baka/)
 
 Готовы проверить результат?
 
@@ -172,8 +172,8 @@ Syntonik для легковых авто: как работает в город
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/ · Syntonik · контакты: https://t.me/ecosyntonik

@@ -23,4 +23,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://syntonik.pages.dev/sitemap.xml
+Sitemap: https://syntonik.r00m.ru/sitemap.xml

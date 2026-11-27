@@ -1,6 +1,6 @@
 # Syntonik для Mercedes-Benz: C-класса, E-класса, GLE, Sprinter
 
-> Источник: https://syntonik.pages.dev/avto/mercedes-benz/
+> Источник: https://syntonik.r00m.ru/avto/mercedes-benz/
 > Syntonik для Mercedes-Benz: дизели OM651 и OM654, бензиновые моторы, микроавтобусы Sprinter, дозировка и замеры.
 
 
@@ -24,43 +24,43 @@ C- и E-классы на дизеле: ТНВД и распылители жи�
 
 AdBlue работает отдельно, доза его не заменяет и не мешает.
 
-> Подбор объёма и консультация — в [контактах](https://syntonik.pages.dev/kontakty/) или в [Telegram-канале](https://t.me/ecosyntonik). Дозировка для всей линейки едина: 1 мл на 10 литров топлива.
+> Подбор объёма и консультация — в [контактах](https://syntonik.r00m.ru/kontakty/) или в [Telegram-канале](https://t.me/ecosyntonik). Дозировка для всей линейки едина: 1 мл на 10 литров топлива.
 
 ## Материалы по теме
 
-- [Грузовики и парки](https://syntonik.pages.dev/blog/syntonik-dlya-gruzovikov/)
-- [Экономия на 100 л](https://syntonik.pages.dev/blog/ekonomiya-na-100-litrah-topliva/)
+- [Грузовики и парки](https://syntonik.r00m.ru/blog/syntonik-dlya-gruzovikov/)
+- [Экономия на 100 л](https://syntonik.r00m.ru/blog/ekonomiya-na-100-litrah-topliva/)
 
 Читайте также
 
 ## Статьи блога
 
-[![Дозировка Syntonik: мерный шприц и бак автомобиля](https://syntonik.pages.dev/assets/img/hero/how-lab.jpg)](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[![Дозировка Syntonik: мерный шприц и бак автомобиля](https://syntonik.r00m.ru/assets/img/hero/how-lab.jpg)](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
 Инструкции
 ### Дозировка Syntonik: сколько лить
 
 Таблица дозировок на бак любого объёма и расчёт упаковки.
 
-[Читать →](https://syntonik.pages.dev/blog/dozirovka-syntonik/)
+[Читать →](https://syntonik.r00m.ru/blog/dozirovka-syntonik/)
 
-[![Замер расхода топлива: одометр и чек с АЗС](https://syntonik.pages.dev/assets/img/hero/calculator-lab.jpg)](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[![Замер расхода топлива: одометр и чек с АЗС](https://syntonik.r00m.ru/assets/img/hero/calculator-lab.jpg)](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
 Инструкции
 ### Как проверять расход честно
 
 Методика замера по одометру и ошибки бортового компьютера.
 
-[Читать →](https://syntonik.pages.dev/blog/kak-proveryat-raskhod/)
+[Читать →](https://syntonik.r00m.ru/blog/kak-proveryat-raskhod/)
 
-[![Цены на Syntonik 2026: упаковки и прайс](https://syntonik.pages.dev/assets/img/hero/market.jpg)](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[![Цены на Syntonik 2026: упаковки и прайс](https://syntonik.r00m.ru/assets/img/hero/market.jpg)](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Цены
 ### Цены 2026: прайс по фасовкам
 
 Сколько стоит обработка бака и что дешевле — 100 мл или литр.
 
-[Читать →](https://syntonik.pages.dev/blog/ceny-syntonik-2026/)
+[Читать →](https://syntonik.r00m.ru/blog/ceny-syntonik-2026/)
 
 Готовы проверить результат?
 
@@ -68,8 +68,8 @@ AdBlue работает отдельно, доза его не заменяет 
 
 Подберём объём под ваш пробег, поможем с дозировкой и проконсультируем по замерам. Консультация бесплатна.
 
-        [Оставить заявку →](https://syntonik.pages.dev/kontakty/#order)
-        [Посмотреть отзывы](https://syntonik.pages.dev/otzyvy/)
+        [Оставить заявку →](https://syntonik.r00m.ru/kontakty/#order)
+        [Посмотреть отзывы](https://syntonik.r00m.ru/otzyvy/)
 
 ---
-Страница: https://syntonik.pages.dev/avto/mercedes-benz/ · Syntonik · контакты: https://t.me/ecosyntonik
+Страница: https://syntonik.r00m.ru/avto/mercedes-benz/ · Syntonik · контакты: https://t.me/ecosyntonik
